@@ -1,0 +1,27 @@
+# ===== 系统文件 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 临时文件与备份（Git 历史可回退，无需提交 .bak）=====
+*.bak
+*.tmp
+*.temp
+~$*
+
+# ===== 依赖与构建产物（当前为纯静态项目，预留）=====
+node_modules/
+dist/
+build/
+
+# ===== 日志 =====
+*.log

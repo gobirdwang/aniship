@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0%" stop-color="#183550"/>
+      <stop offset="55%" stop-color="#0d2033"/>
+      <stop offset="100%" stop-color="#070f1c"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#4fd1ff" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#4fd1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7cda6"/>
+      <stop offset="100%" stop-color="#eeb98f"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3faff"/>
+      <stop offset="100%" stop-color="#d6e7f3"/>
+    </linearGradient>
+    <linearGradient id="tie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5ee0ff"/>
+      <stop offset="100%" stop-color="#4d9fff"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#8fc6ee" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#grid)"/>
+  <circle cx="256" cy="238" r="210" fill="url(#halo)"/>
+  <g fill="#7fdcff" opacity=".5">
+    <circle cx="96" cy="120" r="3"/>
+    <circle cx="424" cy="150" r="2.4"/>
+    <circle cx="404" cy="330" r="2.8"/>
+    <circle cx="108" cy="356" r="2.2"/>
+  </g>
+  <g stroke="#7fdcff" stroke-opacity=".35" stroke-width="2.4" stroke-linecap="round">
+    <path d="M414 96v14M407 103h14"/>
+    <path d="M84 250v10M79 255h10"/>
+  </g>
+
+  <!-- shoulders / lab coat -->
+  <path d="M58 512C66 424 118 376 178 360h156c60 16 112 64 120 152z" fill="url(#coat)"/>
+  <path d="M58 512c8-88 60-136 120-152l18 14c-52 20-92 66-100 138z" fill="#c4d9e9" opacity=".55"/>
+  <path d="M454 512c-8-88-60-136-120-152l-18 14c52 20 92 66 100 138z" fill="#c4d9e9" opacity=".4"/>
+
+  <!-- shirt -->
+  <path d="M222 352l34 52 34-52c-10-8-22-12-34-12s-24 4-34 12z" fill="#173a57"/>
+  <!-- lapels -->
+  <path d="M178 360l78 44-20 28-62-58z" fill="#d2e4f1"/>
+  <path d="M334 360l-78 44 20 28 62-58z" fill="#c9deed"/>
+  <path d="M178 360l78 44-20 28" fill="none" stroke="#a9c6dc" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M334 360l-78 44 20 28" fill="none" stroke="#a9c6dc" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- tie -->
+  <path d="M243 398h26l7 15-20 13-20-13z" fill="url(#tie)"/>
+  <path d="M247 424h18l9 62-18 20-18-20z" fill="url(#tie)"/>
+  <path d="M256 424v82" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+
+  <!-- pocket + pen -->
+  <rect x="318" y="430" width="58" height="46" rx="8" fill="none" stroke="#a9c6dc" stroke-width="3"/>
+  <path d="M330 430v-14" stroke="#4d9fff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M330 416l5 5" stroke="#5ee0ff" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- neck -->
+  <path d="M222 292h68v44c0 16-15 28-34 28s-34-12-34-28z" fill="url(#skin)"/>
+  <path d="M222 318c10 14 24 21 34 21s24-7 34-21v18c0 16-15 28-34 28s-34-12-34-28z" fill="#d99e76" opacity=".45"/>
+
+  <!-- ears -->
+  <ellipse cx="168" cy="224" rx="15" ry="18" fill="#eeb98f"/>
+  <ellipse cx="344" cy="224" rx="15" ry="18" fill="#eeb98f"/>
+  <path d="M165 222c4 4 4 9 0 12M347 222c-4 4-4 9 0 12" fill="none" stroke="#d39a72" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- face -->
+  <ellipse cx="256" cy="214" rx="88" ry="96" fill="url(#skin)"/>
+
+  <!-- hair -->
+  <path d="M168 226
+           C158 150 196 102 256 102
+           C318 102 356 150 344 226
+           L328 226
+           C332 200 328 180 318 164
+           C304 178 284 184 264 180
+           C242 176 224 170 212 160
+           C200 172 190 190 186 210
+           L184 226z" fill="#2b3040"/>
+  <path d="M206 138c14-14 32-21 52-21" fill="none" stroke="#4a5168" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+
+  <!-- eyebrows -->
+  <path d="M202 198q18-9 36-2" fill="none" stroke="#3a3f4d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M274 196q18-7 36 2" fill="none" stroke="#3a3f4d" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- glasses -->
+  <g fill="rgba(150,225,255,.10)" stroke="#6fe3ff" stroke-width="6">
+    <rect x="194" y="202" width="60" height="48" rx="16"/>
+    <rect x="258" y="202" width="60" height="48" rx="16"/>
+  </g>
+  <path d="M254 218q2-5 4 0" fill="none" stroke="#6fe3ff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M194 212l-20-5M318 212l20-5" fill="none" stroke="#6fe3ff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M205 212l12-7M269 212l12-7" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <circle cx="224" cy="226" r="6.5" fill="#26303d"/>
+  <circle cx="288" cy="226" r="6.5" fill="#26303d"/>
+  <circle cx="226.5" cy="223.5" r="2.1" fill="#ffffff"/>
+  <circle cx="290.5" cy="223.5" r="2.1" fill="#ffffff"/>
+
+  <!-- nose -->
+  <path d="M256 234q-6 20 2 25" fill="none" stroke="#d39a72" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- mouth -->
+  <path d="M236 274q20 15 40 0" fill="none" stroke="#c07a58" stroke-width="6" stroke-linecap="round"/>
+</svg>

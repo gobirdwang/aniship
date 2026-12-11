@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="600" viewBox="0 0 520 600">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="34%" r="80%">
+      <stop offset="0%" stop-color="#183550"/>
+      <stop offset="55%" stop-color="#0d2033"/>
+      <stop offset="100%" stop-color="#070f1c"/>
+    </radialGradient>
+    <radialGradient id="halo2" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#4fd1ff" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#4fd1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7cda6"/>
+      <stop offset="100%" stop-color="#eeb98f"/>
+    </linearGradient>
+    <linearGradient id="coat2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3faff"/>
+      <stop offset="100%" stop-color="#d3e4f1"/>
+    </linearGradient>
+    <linearGradient id="tie2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5ee0ff"/>
+      <stop offset="100%" stop-color="#4d9fff"/>
+    </linearGradient>
+    <pattern id="grid2" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#8fc6ee" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070f1c" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#070f1c" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#070f1c" stop-opacity=".94"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="520" height="600" fill="url(#bg2)"/>
+  <rect width="520" height="600" fill="url(#grid2)"/>
+  <circle cx="260" cy="250" r="230" fill="url(#halo2)"/>
+
+  <!-- radar rings -->
+  <g fill="none" stroke="#5ee0ff">
+    <circle cx="260" cy="252" r="188" stroke-opacity=".13" stroke-width="2" stroke-dasharray="4 10"/>
+    <circle cx="260" cy="252" r="146" stroke-opacity=".09" stroke-width="2"/>
+    <path d="M260 64a188 188 0 0 1 133 55" stroke-opacity=".3" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- floating data card: RCS curve -->
+  <g>
+    <rect x="30" y="238" width="98" height="70" rx="11" fill="rgba(13,32,51,.78)" stroke="rgba(94,224,255,.30)" stroke-width="1.5"/>
+    <path d="M44 288h70M44 288v-38" fill="none" stroke="rgba(150,200,235,.35)" stroke-width="1.5"/>
+    <path d="M46 280l12-10 10 5 12-18 10 8 12-14" fill="none" stroke="#5ee0ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90" cy="257" r="3" fill="#8ceaff"/>
+  </g>
+
+  <!-- floating data card: bars -->
+  <g>
+    <rect x="392" y="292" width="98" height="64" rx="11" fill="rgba(13,32,51,.78)" stroke="rgba(94,224,255,.30)" stroke-width="1.5"/>
+    <g fill="#4d9fff">
+      <rect x="408" y="330" width="9" height="14" rx="2"/>
+      <rect x="424" y="320" width="9" height="24" rx="2" opacity=".8"/>
+      <rect x="440" y="312" width="9" height="32" rx="2" opacity=".65"/>
+      <rect x="456" y="324" width="9" height="20" rx="2" opacity=".85"/>
+      <rect x="472" y="306" width="9" height="38" rx="2"/>
+    </g>
+  </g>
+
+  <!-- scattered dots -->
+  <g fill="#7fdcff" opacity=".5">
+    <circle cx="118" cy="120" r="3"/>
+    <circle cx="410" cy="140" r="2.4"/>
+    <circle cx="430" cy="232" r="2.2"/>
+    <circle cx="96" cy="350" r="2.6"/>
+  </g>
+
+  <!-- neck (behind face and collar) -->
+  <path d="M232 268h56v44c0 15-12 25-28 25s-28-10-28-25z" fill="url(#skin2)"/>
+  <path d="M232 292c9 12 21 18 28 18s19-6 28-18v16c0 15-12 25-28 25s-28-10-28-25z" fill="#d99e76" opacity=".45"/>
+
+  <!-- lab coat body with V neckline -->
+  <path d="M52 600
+           C60 470 108 384 168 356
+           C186 348 204 342 222 338
+           L260 392
+           L298 338
+           C316 342 334 348 352 356
+           C412 384 460 470 468 600 Z" fill="url(#coat2)"/>
+  <path d="M52 600C60 470 108 384 168 356l20 12C132 396 96 476 88 600z" fill="#c4d9e9" opacity=".5"/>
+  <path d="M468 600C460 470 412 384 352 356l-20 12C368 396 404 476 412 600z" fill="#c4d9e9" opacity=".38"/>
+
+  <!-- shirt inside V -->
+  <path d="M222 338L260 392L298 338Z" fill="#173a57"/>
+
+  <!-- shirt collar tips -->
+  <path d="M232 330L260 356L248 372L224 344Z" fill="#eaf4fb" stroke="#b9d2e4" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M288 330L260 356L272 372L296 344Z" fill="#eaf4fb" stroke="#b9d2e4" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- coat lapels -->
+  <path d="M222 338L260 392L244 414L204 358Z" fill="#d2e4f1"/>
+  <path d="M298 338L260 392L276 414L316 358Z" fill="#c9deed"/>
+  <path d="M222 338L260 392L244 414" fill="none" stroke="#a9c6dc" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M298 338L260 392L276 414" fill="none" stroke="#a9c6dc" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- tie -->
+  <path d="M246 352h28l8 16-22 14-22-14z" fill="url(#tie2)"/>
+  <path d="M251 380h18l9 72-18 22-18-22z" fill="url(#tie2)"/>
+  <path d="M260 380v94" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+
+  <!-- pocket + pen -->
+  <rect x="322" y="452" width="58" height="46" rx="8" fill="none" stroke="#a9c6dc" stroke-width="3"/>
+  <path d="M334 452v-14" stroke="#4d9fff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M334 438l5 5" stroke="#5ee0ff" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- ears -->
+  <ellipse cx="178" cy="210" rx="14" ry="17" fill="#eeb98f"/>
+  <ellipse cx="342" cy="210" rx="14" ry="17" fill="#eeb98f"/>
+  <path d="M175 208c4 4 4 8 0 11M345 208c-4 4-4 8 0 11" fill="none" stroke="#d39a72" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- face -->
+  <ellipse cx="260" cy="200" rx="82" ry="90" fill="url(#skin2)"/>
+
+  <!-- hair -->
+  <path d="M178 212
+           C168 140 204 96 260 96
+           C318 96 354 140 342 212
+           L327 212
+           C331 188 327 168 317 153
+           C303 167 284 173 265 169
+           C243 165 225 159 213 149
+           C201 161 191 179 187 199
+           L185 212z" fill="#2b3040"/>
+  <path d="M211 132c13-13 30-20 49-20" fill="none" stroke="#4a5168" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+
+  <!-- eyebrows -->
+  <path d="M207 184q17-8 34-2" fill="none" stroke="#3a3f4d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M279 182q17-6 34 2" fill="none" stroke="#3a3f4d" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- glasses -->
+  <g fill="rgba(150,225,255,.10)" stroke="#6fe3ff" stroke-width="6">
+    <rect x="199" y="188" width="56" height="44" rx="15"/>
+    <rect x="265" y="188" width="56" height="44" rx="15"/>
+  </g>
+  <path d="M255 203q2-5 4 0" fill="none" stroke="#6fe3ff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M199 198l-19-5M321 198l19-5" fill="none" stroke="#6fe3ff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M210 198l11-6M276 198l11-6" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <circle cx="227" cy="211" r="6" fill="#26303d"/>
+  <circle cx="293" cy="211" r="6" fill="#26303d"/>
+  <circle cx="229.3" cy="208.8" r="1.9" fill="#ffffff"/>
+  <circle cx="295.3" cy="208.8" r="1.9" fill="#ffffff"/>
+
+  <!-- nose -->
+  <path d="M260 218q-5 18 2 23" fill="none" stroke="#d39a72" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- mouth -->
+  <path d="M241 256q19 14 38 0" fill="none" stroke="#c07a58" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- bottom fade for label legibility -->
+  <rect x="0" y="420" width="520" height="180" fill="url(#bottomFade)"/>
+</svg>
