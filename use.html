@@ -967,6 +967,91 @@
   /* 提示条 */
   .toast{border-radius:3px;background:rgba(10,21,33,.96);border:1px solid var(--line-2)}
 
+  /* —— 计算示例：目指信息 / 参数录入 / 场景预测 / 库检索 —— */
+  .up-zone{
+    display:flex;flex-direction:column;align-items:center;gap:5px;
+    margin:10px 12px 0;padding:16px 12px;border:1px dashed var(--line-2);border-radius:3px;
+    background:rgba(255,255,255,.015);
+  }
+  .up-zone .ic{width:20px;height:20px;color:var(--accent)}
+  .up-zone b{font-size:17px;font-weight:600;color:var(--ink-2);text-align:center}
+  .up-zone span{font-size:17px;color:var(--ink-3)}
+  .up-acts,.flow-acts{display:flex;gap:8px;padding:10px 12px 8px}
+  .up-acts .m-act,.flow-acts .m-act{height:30px;padding:0 12px;font-size:17px}
+  .up-acts label.m-act{display:inline-flex;align-items:center;cursor:pointer}
+  .seq-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px 12px 0}
+  .seq-item{position:relative;aspect-ratio:4/3;border:1px solid var(--line);border-radius:2px;overflow:hidden;background:#050e17}
+  .seq-item canvas,.seq-item img{display:block;width:100%;height:100%;object-fit:cover}
+  .seq-cap{position:absolute;left:4px;bottom:4px;padding:0 4px;border-radius:2px;background:rgba(2,10,18,.72);color:var(--ink-2);font-family:var(--mono);font-size:17px;line-height:18px}
+  .det-list{padding:8px 12px 0}
+  .det-row{display:flex;align-items:baseline;gap:10px;height:30px;border-bottom:1px solid var(--line)}
+  .det-row span{flex:none;width:92px;font-size:17px;color:var(--ink-3)}
+  .det-row b{flex:1;min-width:0;font-size:17px;font-weight:600;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .f-grp{padding:9px 12px 3px;font-size:17px;font-weight:650;color:var(--ink-2);border-top:1px solid var(--line-2)}
+  .f-grp.first{border-top:0;padding-top:4px}
+  .f-row{display:flex;align-items:center;gap:10px;padding:3px 12px}
+  .f-row label{flex:none;width:88px;font-size:17px;color:var(--ink-3)}
+  .f-row input,.f-row select,.f-row textarea{
+    flex:1;min-width:0;height:28px;padding:0 8px;border:1px solid var(--line-2);border-radius:2px;
+    background:rgba(255,255,255,.035);color:var(--ink-2);font-size:17px;font-family:inherit;
+  }
+  .f-row select option{background:#0a1521;color:var(--ink-2)}
+  .f-row textarea{height:52px;padding:5px 8px;line-height:1.4;resize:none}
+  .f-row input:focus,.f-row select:focus,.f-row textarea:focus{outline:none;border-color:var(--accent-line);background:rgba(53,184,220,.07)}
+  .f-file{flex:none;height:28px;padding:0 10px;border:1px solid var(--line-2);border-radius:2px;background:rgba(255,255,255,.03);color:var(--ink-2);font-size:17px}
+  .f-file:hover{border-color:var(--accent-line);color:var(--accent-strong)}
+  .f-name{flex:1;min-width:0;font-style:normal;font-size:17px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sc-body{padding:8px 12px 6px}
+  .sc-line{display:flex;align-items:center;gap:8px;height:28px;font-size:17px;color:var(--ink-2)}
+  .sc-line.done{color:var(--ok)}
+  .sc-line.active{color:var(--accent-strong)}
+  .sc-line .spinner{width:14px;height:14px;border-width:1.5px;margin:0;flex:none}
+  .sc-line .dot{width:14px;height:14px;border-radius:50%;flex:none;display:grid;place-items:center;color:var(--ok)}
+  .sc-line .dot .ic{width:9px;height:9px;stroke-width:2.6}
+  .sc-bar{height:4px;margin:8px 0 4px;border-radius:2px;background:rgba(255,255,255,.07);overflow:hidden}
+  .sc-bar i{display:block;height:100%;background:linear-gradient(90deg,#1f86a8,#5fd3ee);transition:width .18s linear}
+  .sc-kv{display:flex;align-items:baseline;gap:10px;height:30px;border-bottom:1px solid var(--line);font-size:17px}
+  .sc-kv span{flex:none;width:104px;color:var(--ink-3)}
+  .sc-kv b{flex:1;min-width:0;font-family:var(--mono);font-weight:650;color:var(--ink-2)}
+  .sc-note{font-size:17px;line-height:1.6;color:var(--ink-3);padding-top:8px}
+  .sc-note b{color:var(--accent-strong)}
+
+  /* —— 模型计算结果：四块（RCS / 一维像 / SAR / 评估） —— */
+  .res-body{
+    flex:1;min-height:0;position:relative;display:grid;
+    grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:14px;padding:14px 18px 16px;
+  }
+  .res-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:0}
+  .res-bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:0}
+  .res-top .plot-panel,.res-bottom .plot-panel{min-height:0}
+  .sar-single{flex:1;min-height:0;border-radius:3px}
+
+  .eval-panel{display:flex;flex-direction:column;gap:8px}
+  .eval-wrap{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+  .eval-hero{
+    flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;
+    padding:9px 14px;border:1px solid var(--line);border-radius:3px;
+    background:linear-gradient(180deg,rgba(53,184,220,.10),rgba(10,21,33,.55));
+  }
+  .eval-k{grid-column:1;grid-row:1;align-self:end;font-size:17px;color:var(--ink-3)}
+  .eval-num{grid-column:2;grid-row:1 / span 2;font-family:var(--mono);font-size:36px;line-height:1;font-weight:700;color:var(--accent-strong)}
+  .eval-num span{font-size:17px;margin-left:1px}
+  .eval-state{grid-column:1;grid-row:2;align-self:start;font-size:17px;color:var(--ok)}
+
+  .ev-list{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
+  .ev-row{
+    flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:9px;
+    padding:0 12px;border:1px solid var(--line);border-radius:3px;
+    background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.008));
+  }
+  .ev-line{display:flex;align-items:baseline;gap:10px;font-size:17px;line-height:1}
+  .ev-line em{font-family:var(--mono);font-style:normal;color:var(--ink-3);letter-spacing:.5px}
+  .ev-line span{color:var(--ink-2)}
+  .ev-line b{margin-left:auto;font-family:var(--mono);font-weight:650;font-size:17px;color:var(--accent-strong)}
+  .ev-line b span{font-size:17px;font-weight:600;color:var(--ink-3);margin-left:1px}
+  .ev-bar{display:block;height:8px;border-radius:2px;background:rgba(255,255,255,.06);overflow:hidden}
+  .ev-bar i{display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,#1f86a8,#5fd3ee)}
+
 </style>
 </head>
 <body>
@@ -1059,70 +1144,80 @@
           </div>
         </header>
 
-        <div class="charts" id="resCharts">
-          <div class="plot-panel">
-            <div class="plot-hd">
-              <h4>RCS 曲线</h4>
-              <span class="plot-legend"><em class="lg"><i></i>实测</em><em class="lg"><i class="sim"></i>仿真</em></span>
+        <div class="res-body" id="resCharts">
+          <div class="res-top">
+            <div class="plot-panel">
+              <div class="plot-hd">
+                <h4>RCS 曲线</h4>
+                <span class="plot-legend"><em class="lg"><i></i>实测</em><em class="lg"><i class="sim"></i>仿真</em></span>
+              </div>
+              <div class="plot-wrap"><svg id="rcsCurve"></svg></div>
             </div>
-            <div class="plot-wrap"><svg id="rcsCurve"></svg></div>
+            <div class="plot-panel">
+              <div class="plot-hd">
+                <h4>一维像</h4>
+                <span class="plot-legend"><em class="lg"><i></i>实测</em><em class="lg"><i class="sim"></i>仿真</em></span>
+              </div>
+              <div class="plot-wrap"><svg id="rangeProfile"></svg></div>
+            </div>
           </div>
-          <div class="plot-panel">
-            <div class="plot-hd">
-              <h4>一维像曲线</h4>
-              <span class="plot-legend"><em class="lg"><i></i>实测</em><em class="lg"><i class="sim"></i>仿真</em></span>
+
+          <div class="res-bottom">
+            <div class="plot-panel">
+              <div class="plot-hd">
+                <h4>SAR 图像</h4>
+                <span class="plot-sub">分辨率 0.15 m</span>
+              </div>
+              <div class="sar-frame sar-single">
+                <canvas id="sarImage"></canvas>
+                <div class="sar-cross"><span class="cx"></span><span class="cy"></span><span class="dot"></span><span class="tag">T1</span></div>
+              </div>
             </div>
-            <div class="plot-wrap"><svg id="rangeProfile"></svg></div>
+
+            <div class="plot-panel eval-panel">
+              <div class="plot-hd">
+                <h4>评估结果</h4>
+              </div>
+              <div class="eval-wrap">
+                <div class="eval-hero">
+                  <span class="eval-k">最终评估结果</span>
+                  <b class="eval-num">82<span>%</span></b>
+                  <span class="eval-state">五个域综合评定</span>
+                </div>
+                <div class="ev-list">
+                  <div class="ev-row">
+                    <div class="ev-line"><em>01</em><span>时域</span><b>82<span>%</span></b></div>
+                    <span class="ev-bar"><i style="width:82%"></i></span>
+                  </div>
+                  <div class="ev-row">
+                    <div class="ev-line"><em>02</em><span>空域</span><b>80<span>%</span></b></div>
+                    <span class="ev-bar"><i style="width:80%"></i></span>
+                  </div>
+                  <div class="ev-row">
+                    <div class="ev-line"><em>03</em><span>频域</span><b>85<span>%</span></b></div>
+                    <span class="ev-bar"><i style="width:85%"></i></span>
+                  </div>
+                  <div class="ev-row">
+                    <div class="ev-line"><em>04</em><span>能量域</span><b>90<span>%</span></b></div>
+                    <span class="ev-bar"><i style="width:90%"></i></span>
+                  </div>
+                  <div class="ev-row">
+                    <div class="ev-line"><em>05</em><span>极化域</span><b>81<span>%</span></b></div>
+                    <span class="ev-bar"><i style="width:81%"></i></span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div class="res-empty" id="resEmpty">
             <div class="empty-card">
               <div class="empty-ic"><svg class="ic"><use href="#i-grid"/></svg></div>
               <div class="empty-title">等待模型计算结果</div>
-              <div class="empty-desc" id="resEmptyDesc">输入参数并完成计算后，曲线将在此展示</div>
+              <div class="empty-desc" id="resEmptyDesc">输入参数并完成计算后，结果将在此展示</div>
               <div class="empty-steps"><span class="on">01 参数解析</span><i>→</i><span>02 数据检索</span><i>→</i><span>03 模型计算</span></div>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section class="card sar-card">
-        <header class="sar-hd">
-          <div class="sh-left">
-            <h3>SAR 成像结果</h3>
-            <span>修模前 / 后对比</span>
-          </div>
-          <div class="sh-right">
-            <span class="unit-chip">0.15 m</span>
-          </div>
-        </header>
-        <div class="sar-empty" id="sarEmpty">
-          <div class="empty-card">
-            <div class="empty-ic"><svg class="ic"><use href="#i-grid"/></svg></div>
-            <div class="empty-title">等待模型计算结果</div>
-            <div class="empty-desc">计算完成后展示修模前后 SAR 对比</div>
-          </div>
-        </div>
-        <div class="sar-body">
-
-          <figure class="sar-fig">
-            <div class="sar-fig-hd">
-              <span class="sar-tag">修模前</span>
-            </div>
-            <div class="sar-frame">
-              <canvas id="sarBefore"></canvas>
-              <div class="sar-cross"><span class="cx"></span><span class="cy"></span><span class="dot"></span><span class="tag">T1</span></div>
-            </div>
-          </figure>
-          <figure class="sar-fig">
-            <div class="sar-fig-hd">
-              <span class="sar-tag after">修模后</span>
-            </div>
-            <div class="sar-frame">
-              <canvas id="sarAfter"></canvas>
-              <div class="sar-cross"><span class="cx"></span><span class="cy"></span><span class="dot"></span><span class="tag">T1</span></div>
-            </div>
-          </figure>
         </div>
       </section>
     </div>
@@ -1322,7 +1417,7 @@
     if (!svg) return;
     const W = svg.clientWidth, H = svg.clientHeight;
     if (!W || !H) return;
-    const pad = Object.assign({ l:38, r:14, t:18, b:22 }, cfg.pad || {});
+    const pad = Object.assign({ l:46, r:16, t:24, b:26 }, cfg.pad || {});
     const iw = Math.max(8, W - pad.l - pad.r);
     const ih = Math.max(8, H - pad.t - pad.b);
     const n = cfg.series[0].values.length;
@@ -1334,13 +1429,13 @@
     (cfg.ticks || []).forEach(t => {
       const y = ys(t);
       out += `<line x1="${pad.l}" y1="${y.toFixed(2)}" x2="${pad.l+iw}" y2="${y.toFixed(2)}" stroke="#17344F" stroke-width="1"/>
-              <text x="${pad.l-7}" y="${(y+3).toFixed(2)}" text-anchor="end" fill="#7A9CBE" font-size="9">${t}</text>`;
+              <text x="${pad.l-7}" y="${(y+3).toFixed(2)}" text-anchor="end" fill="#7A9CBE" font-size="13">${t}</text>`;
     });
 
     (cfg.xLabels || []).forEach((lab, i, arr) => {
       const x = pad.l + iw * i / (arr.length - 1);
       out += `<line x1="${x.toFixed(2)}" y1="${pad.t}" x2="${x.toFixed(2)}" y2="${(pad.t+ih).toFixed(2)}" stroke="#10273D" stroke-width="1"/>
-              <text x="${x.toFixed(2)}" y="${H-7}" text-anchor="${i===0?"start":i===arr.length-1?"end":"middle"}" fill="#7A9CBE" font-size="9">${lab}</text>`;
+              <text x="${x.toFixed(2)}" y="${H-7}" text-anchor="${i===0?"start":i===arr.length-1?"end":"middle"}" fill="#7A9CBE" font-size="13">${lab}</text>`;
     });
 
     if (cfg.area){
@@ -1375,10 +1470,10 @@
               stroke="#7FE6FF" stroke-width="1" stroke-dasharray="3 3" opacity=".38"/>
               <circle cx="${mx.toFixed(2)}" cy="${my.toFixed(2)}" r="4.2" fill="#06121F" stroke="#37C2FF" stroke-width="2"/>`;
       if (cfg.marker.label){
-        const bw = cfg.marker.label.length * 5.6 + 14;
+        const bw = cfg.marker.label.length * 8.6 + 18;
         const bx = clamp(mx - bw / 2, pad.l, pad.l + iw - bw);
-        out += `<rect x="${bx.toFixed(2)}" y="2" width="${bw.toFixed(1)}" height="16" rx="5" fill="#0C2338"/>
-                <text x="${(bx + bw/2).toFixed(2)}" y="13.4" text-anchor="middle" fill="#fff" font-size="8.5" font-weight="600">${cfg.marker.label}</text>`;
+        out += `<rect x="${bx.toFixed(2)}" y="1" width="${bw.toFixed(1)}" height="21" rx="5" fill="#0C2338"/>
+                <text x="${(bx + bw/2).toFixed(2)}" y="16" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">${cfg.marker.label}</text>`;
       }
     }
 
@@ -1585,8 +1680,7 @@
 
   function renderSAR(d){
     if (!d) return;
-    paintSAR($("#sarBefore"), d.seed + 911, 1.7, { quality:"raw" });
-    paintSAR($("#sarAfter"), d.seed + 911, 1.7, { quality:"corrected" });
+    paintSAR($("#sarImage"), d.seed + 911, 1.7, { quality:"corrected" });
   }
 
   /* ------------------------- right result panel ------------------------- */
@@ -1628,7 +1722,6 @@
     $("#simBtn").disabled = gated;
 
     requestAnimationFrame(() => {
-      $("#sarEmpty").classList.add("hide");
       renderResultCurves(d);
       renderSAR(d);
     });
@@ -1706,6 +1799,242 @@
     return card;
   }
 
+  /* ------ 计算示例：目指信息上传 → 参数录入 → 动态场景预测 → 库检索 → 演化模型 ------ */
+  const RECON = { form: {} };
+
+  function paintSatFrame(cv, seed, idx){
+    const W = 300, H = 225;
+    cv.width = W; cv.height = H;
+    const ctx = cv.getContext("2d");
+    const rnd = mulberry32(seed);
+    const g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, "#0a2033"); g.addColorStop(.5, "#0d2b45"); g.addColorStop(1, "#081926");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 220; i++){
+      const x = rnd() * W, y = rnd() * H, r = 8 + rnd() * 30;
+      ctx.strokeStyle = "rgba(120,180,220," + (0.03 + rnd() * 0.05).toFixed(3) + ")";
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.stroke();
+    }
+    ctx.fillStyle = "rgba(66,92,108,.5)";
+    ctx.beginPath();
+    ctx.moveTo(W * .66, H * .02); ctx.lineTo(W * 1.02, H * .3);
+    ctx.lineTo(W * .98, H * .98); ctx.lineTo(W * .72, H * .9);
+    ctx.lineTo(W * .6, H * .42); ctx.closePath(); ctx.fill();
+    for (let i = 0; i < 7; i++){
+      const cx = rnd() * W, cy = rnd() * H * .7, rr = 12 + rnd() * 28;
+      const cg = ctx.createRadialGradient(cx, cy, 2, cx, cy, rr);
+      cg.addColorStop(0, "rgba(226,240,250,.22)"); cg.addColorStop(1, "rgba(226,240,250,0)");
+      ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(cx, cy, rr, 0, Math.PI * 2); ctx.fill();
+    }
+    const tx = W * (.30 + idx * .035), ty = H * (.44 + idx * .012);
+    ctx.fillStyle = "rgba(180,240,255,.28)";
+    ctx.fillRect(tx - 22, ty - 1, 44, 2);
+    ctx.fillStyle = "#f2fbff";
+    ctx.beginPath(); ctx.ellipse(tx, ty, 8, 3.2, .55, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = "rgba(94,224,255,.9)"; ctx.lineWidth = 1.2;
+    ctx.strokeRect(tx - 15, ty - 12, 30, 24);
+    ctx.beginPath();
+    ctx.moveTo(tx - 5, ty); ctx.lineTo(tx + 5, ty);
+    ctx.moveTo(tx, ty - 5); ctx.lineTo(tx, ty + 5); ctx.stroke();
+  }
+
+  function buildDemoFrames(n){
+    const out = [];
+    for (let i = 0; i < n; i++){
+      const cv = document.createElement("canvas");
+      paintSatFrame(cv, 3301 + i * 97, i);
+      out.push(cv);
+    }
+    return out;
+  }
+
+  function beginComputeFlow(){
+    if (chat.busy) return;
+    chat.busy = true; updateSend();
+    const hello = aiBody.querySelector(".ai-hello");
+    if (hello) hello.remove();
+    addUser(CHAT_COMPUTE_EXAMPLE);
+    addAi("已接收计算请求。请上传目指信息：目标指示卫星图片序列，系统会自动识别侦查平台与传感器参数。");
+    const card = addCard(`
+      <div class="ai-card-hd"><span>目指信息</span><span class="mut">卫星图片序列</span></div>
+      <div class="up-zone">
+        <svg class="ic"><use href="#i-upload"/></svg>
+        <b>拖入卫星图片序列，或选择本地图片</b>
+        <span>支持 JPG / PNG，建议 3–12 帧</span>
+      </div>
+      <div class="up-acts">
+        <button class="m-act primary" data-demo>使用示例序列（6 帧）</button>
+        <label class="m-act" data-pick>选择图片<input type="file" accept="image/*" multiple hidden></label>
+      </div>`);
+    const demo = card.querySelector("[data-demo]");
+    const pick = card.querySelector("input[type=file]");
+    demo.addEventListener("click", () => {
+      demo.disabled = true;
+      startReconDetect(buildDemoFrames(6));
+    });
+    pick.addEventListener("change", () => {
+      const files = Array.prototype.slice.call(pick.files || [], 0, 12);
+      if (!files.length) return;
+      const nodes = files.map(f => {
+        const img = document.createElement("img");
+        img.src = URL.createObjectURL(f);
+        img.alt = f.name;
+        return img;
+      });
+      startReconDetect(nodes);
+    });
+  }
+
+  function startReconDetect(nodes){
+    addAi(`已接收 ${nodes.length} 帧目指图像，正在自动识别侦查平台与传感器参数…`);
+    const card = addCard(`
+      <div class="ai-card-hd"><span>目指图片序列</span><span class="mut">${nodes.length} 帧</span></div>
+      <div class="seq-strip" data-strip></div>
+      <div class="det-list" data-det>
+        <div class="det-row"><span>识别状态</span><b>图像分析中…</b></div>
+      </div>`);
+    const strip = card.querySelector("[data-strip]");
+    nodes.forEach((node, i) => {
+      const box = document.createElement("div");
+      box.className = "seq-item";
+      box.appendChild(node);
+      const cap = document.createElement("span");
+      cap.className = "seq-cap";
+      cap.textContent = "T" + (i + 1);
+      box.appendChild(cap);
+      strip.appendChild(box);
+    });
+    setTimeout(() => {
+      card.querySelector("[data-det]").innerHTML = `
+        <div class="det-row"><span>侦查平台</span><b>GF-7 光学侦察卫星（低轨）</b></div>
+        <div class="det-row"><span>传感器波段</span><b>可见光 / 多光谱 0.45–0.90 μm</b></div>
+        <div class="det-row"><span>空间分辨率</span><b>0.5 m</b></div>
+        <div class="det-row"><span>时间跨度</span><b>08:12 – 08:24 · ${nodes.length} 帧</b></div>`;
+      const acts = document.createElement("div");
+      acts.className = "flow-acts";
+      acts.innerHTML = `<button class="m-act primary" data-next>确认目指信息，进入计算</button>`;
+      card.appendChild(acts);
+      acts.querySelector("[data-next]").addEventListener("click", () => {
+        acts.className = "sc-body";
+        acts.innerHTML = `<div class="sc-line done"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span>目指信息已确认</div>`;
+        showParamsForm();
+      });
+    }, 1300);
+  }
+
+  function showParamsForm(){
+    addAi("目指信息已确认。请补全目标、环境与武器平台参数，随后启动动态场景分析模型。");
+    const card = addCard(`
+      <div class="ai-card-hd"><span>计算输入</span><span class="mut">目标 / 环境 / 平台</span></div>
+      <div class="f-grp first">目标信息</div>
+      <div class="f-row"><label>目标类型</label><select data-k="type"><option>驱逐舰</option><option>护卫舰</option><option>补给舰</option><option>航母</option></select></div>
+      <div class="f-row"><label>目标位置</label><input data-k="pos" value="32°37′N · 122°46′E"></div>
+      <div class="f-row"><label>角反能力</label><input data-k="corner" value="8 具 · L 型"></div>
+      <div class="f-row"><label>箔条能力</label><input data-k="chaff" value="4 发 · V 型"></div>
+      <div class="f-row"><label>历史情报</label><textarea data-k="hist">近 30 天 3 次经过该海域，惯于贴岸航行，干扰释放决策偏早。</textarea></div>
+      <div class="f-grp">环境信息</div>
+      <div class="f-row"><label>海况</label><input data-k="sea" value="3 级"></div>
+      <div class="f-row"><label>风向</label><input data-k="wind" value="045° · 东北风"></div>
+      <div class="f-row"><label>浪向</label><input data-k="wave" value="030°"></div>
+      <div class="f-row"><label>时间</label><input data-k="time" value="2026-12-14 08:24"></div>
+      <div class="f-grp">武器平台</div>
+      <div class="f-row"><label>平台型号</label><select data-k="wp"><option>舰载反舰导弹 · A 型</option><option>舰载反舰导弹 · B 型</option></select></div>
+      <div class="f-row"><label>传感器信息</label><input data-k="sensor" value="主动雷达 + 光电复合"></div>
+      <div class="f-row"><label>平台位置</label><input data-k="wpos" value="32°12′N · 123°05′E"></div>
+      <div class="f-row"><label>弹道文件</label><button class="f-file" data-file>上传弹道文件</button><i class="f-name" data-fname>未上传</i></div>
+      <div class="flow-acts"><button class="m-act primary" data-run>提交并启动计算</button></div>`);
+    const fileBtn = card.querySelector("[data-file]");
+    const fname = card.querySelector("[data-fname]");
+    fileBtn.addEventListener("click", () => {
+      fname.textContent = "ballistic_A.txt · 已载入";
+      fileBtn.textContent = "重新上传";
+    });
+    const run = card.querySelector("[data-run]");
+    run.addEventListener("click", () => {
+      const get = k => { const el = card.querySelector(`[data-k="${k}"]`); return el ? el.value : ""; };
+      RECON.form = {
+        type: get("type"), pos: get("pos"), corner: get("corner"), chaff: get("chaff"), hist: get("hist"),
+        sea: get("sea"), wind: get("wind"), wave: get("wave"), time: get("time"),
+        wp: get("wp"), sensor: get("sensor"), wpos: get("wpos")
+      };
+      run.disabled = true;
+      run.textContent = "已提交";
+      card.querySelectorAll("input,select,textarea,button").forEach(el => { el.disabled = true; });
+      runSceneModel();
+    });
+  }
+
+  function runSceneModel(){
+    addAi("目标 / 环境 / 平台参数已入库，调用动态场景分析模型。");
+    const card = addCard(`
+      <div class="ai-card-hd"><span>动态场景分析模型</span><span class="mut" data-st>运行中</span></div>
+      <div class="sc-body" data-body>
+        <div class="sc-line done"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span>目标 / 环境 / 平台参数校验通过</div>
+        <div class="sc-line active"><span class="spinner"></span>正在预测十分钟后目标的位置…</div>
+        <div class="sc-bar"><i data-bar style="width:8%"></i></div>
+      </div>`);
+    const bar = card.querySelector("[data-bar]");
+    let p = 8;
+    const timer = setInterval(() => { p = Math.min(92, p + 6); bar.style.width = p + "%"; }, 170);
+    setTimeout(() => {
+      clearInterval(timer);
+      bar.style.width = "100%";
+      card.querySelector("[data-st]").textContent = "已完成";
+      card.querySelector("[data-body]").innerHTML = `
+        <div class="sc-line done"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span>动态场景分析完成</div>
+        <div class="sc-kv"><span>预测位置</span><b>32°37.8′N · 122°47.2′E</b></div>
+        <div class="sc-kv"><span>航向 / 航速</span><b>118° · 18 kn</b></div>
+        <div class="sc-kv"><span>预测置信度</span><b>91%</b></div>
+        <div class="sc-note">已生成 10 分钟后目标态势，转入库检索与评估比对。</div>`;
+      showLibraryCompare();
+    }, 2500);
+  }
+
+  function showLibraryCompare(){
+    addCard(`
+      <div class="ai-card-hd"><span>库检索</span><span class="mut">检索 3 条 · 最高 74.1%</span></div>
+      <div class="det-list">
+        <div class="det-row"><span>R-0344</span><b>海况 3 级 · 四角反阵 · X 波段 · 74.1%</b></div>
+        <div class="det-row"><span>R-0388</span><b>海况 2 级 · 三角反阵 · X 波段 · 63.5%</b></div>
+        <div class="det-row"><span>R-0209</span><b>海况 4 级 · 双角反阵 · Ku 波段 · 52.3%</b></div>
+      </div>
+      <div class="sc-note" style="padding:0 12px 10px">与评估模型比对：一致度 <b>76%</b>，未达 80%，自动转入演化模型计算。</div>`);
+    setTimeout(runEvolution, 900);
+  }
+
+  function runEvolution(){
+    const card = addCard(`
+      <div class="ai-card-hd"><span>演化模型计算</span><span class="mut" data-st>运行中</span></div>
+      <div class="sc-body" data-body>
+        <div class="sc-line active"><span class="spinner"></span>按目标运动与干扰释放规律重算…</div>
+        <div class="sc-bar"><i data-bar style="width:10%"></i></div>
+      </div>`);
+    const bar = card.querySelector("[data-bar]");
+    let p = 10;
+    const timer = setInterval(() => { p = Math.min(94, p + 9); bar.style.width = p + "%"; }, 150);
+    setTimeout(() => {
+      clearInterval(timer);
+      bar.style.width = "100%";
+      card.querySelector("[data-st]").textContent = "已完成";
+      card.querySelector("[data-body]").innerHTML = `
+        <div class="sc-line done"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span>演化模型计算完成</div>
+        <div class="sc-kv"><span>一致度</span><b>82%</b></div>
+        <div class="sc-kv"><span>评估结论</span><b>达到 80% 要求</b></div>
+        <div class="sc-note">结果已输出至右侧「模型计算结果」，可进行装订与推演。</div>`;
+      finishComputeFlow();
+    }, 1900);
+  }
+
+  function finishComputeFlow(){
+    const vals = { sea: 3, jam: "三角反阵", chaff: 4, chaffType: "V", band: "X", graze: 60 };
+    const d = makeChatResult(vals);
+    renderResult(d, { sub: "动态场景分析 · 演化模型 · 一致度 82%", vals, ranked: null, gate: false });
+    toast("计算完成 · 可装订与推演");
+    chat.busy = false;
+    updateSend();
+  }
+
   function addThinking(label){
     return addAi(`<div class="ai-steps">
       <div class="ai-step done"><span class="dot"><svg class="ic"><use href="#i-check"/></svg></span>解析特性参数</div>
@@ -1737,12 +2066,12 @@
           <span>海况 ${fmt(t.sea, 0)}级 · ${t.jam} · 箔条 ${fmt(t.chaff, 0)}/${t.chaffType} · ${t.band} · ${fmt(t.graze, 0)}°</span>
         </div>
         <div class="m-score"><b>${pct(r.score)}%</b><span class="m-bar"><i style="width:${Math.max(4, pct(r.score))}%"></i></span></div>
-        ${ok ? `<button class="m-act" data-apply="${r.ds.id}">查看结果</button>` : `<span class="m-ref">未命中</span>`}
+        <button class="m-act" data-apply="${r.ds.id}">查看结果</button>
       </div>`;
     }).join("");
 
     const card = addCard(`
-      <div class="ai-card-hd"><span>相似数据</span><span class="mut">阈值 ${CHAT_THRESHOLD * 100}%</span></div>
+      <div class="ai-card-hd"><span>相似数据</span></div>
       ${rows}
       ${matched ? `<div class="ai-note" style="padding-top:9px"><button class="m-act" data-force="1" style="height:26px">改用模型计算</button></div>` : ""}
     `);
@@ -1761,7 +2090,7 @@
 
   function askCompute(parsed, ranked){
     const card = addCard(`
-      <div class="ai-card-hd"><span>未命中相似数据</span><span class="mut">最高相似度 ${pct(ranked[0].score)}%</span></div>
+      <div class="ai-card-hd"><span>相似数据参考</span><span class="mut">最高相似度 ${pct(ranked[0].score)}%</span></div>
       <div class="need-card">
         <div class="need-tip">是否使用 ${MODEL.name} 进行计算？</div>
         <div class="need-row">
@@ -1975,7 +2304,7 @@
       body.innerHTML = `<div class="eval-load"><span class="spinner"></span>正在评估运算结果…</div>`;
 
       chat.evalRound = (chat.evalRound || 0) + 1;
-      const score = chat.evalRound === 1 ? 72 : 82;
+      const score = 82;
 
       setTimeout(() => {
         if (score >= 80) {
@@ -1983,7 +2312,7 @@
             <div class="eval-k">评估结果</div>
             <div class="eval-top"><b>${score}<span>%</span></b></div>
             <div class="eval-bar"><i style="width:${score}%"></i></div>
-            <p class="eval-note">高于 80% 阈值，结果可信，可继续装订或推演。</p>`;
+            <p class="eval-note">评估通过，结果可信，可继续装订或推演。</p>`;
           $("#bindBtn").disabled = false;
           $("#simBtn").disabled = false;
           toast(`评估通过 · ${score}%`);
@@ -1992,7 +2321,7 @@
             <div class="eval-k">评估结果</div>
             <div class="eval-top"><b class="warn">${score}<span>%</span></b></div>
             <div class="eval-bar"><i class="warn" style="width:${score}%"></i></div>
-            <p class="eval-note bad">低于 80% 阈值，评估未通过，是否重新计算？</p>
+            <p class="eval-note bad">评估未通过，是否重新计算？</p>
             <div class="eval-acts">
               <button class="m-act primary" data-re>重新计算</button>
               <button class="m-act" data-hold>暂不重算</button>
@@ -2034,10 +2363,14 @@
   }
 
   function applyDataset(id, parsed){
-    const r = showDatasetResult(id, { parsed: parsed || null, ranked: parsed ? rankDatasets(parsed.vals) : null });
+    const ranked = parsed ? rankDatasets(parsed.vals) : null;
+    const r = showDatasetResult(id, { parsed: parsed || null, ranked });
     if (!r) return;
-    addAi(`已载入 <b>${r.ds.id}</b>：峰值 RCS ${r.ds.peak.toFixed(1)} dBsm，方位 ${r.ds.angle}°。`);
-    toast(`已载入 ${r.ds.id}`);
+    const hit = ranked ? ranked.find(x => x.ds.id === id) : null;
+    const low = hit ? hit.score < CHAT_THRESHOLD : false;
+    const note = low ? `（相似度 ${pct(hit.score)}%，仅作参考）` : "";
+    addAi(`已载入 <b>${r.ds.id}</b>：峰值 RCS ${r.ds.peak.toFixed(1)} dBsm，方位 ${r.ds.angle}°。${note}`);
+    toast(low ? `已载入 ${r.ds.id} · 仅作参考` : `已载入 ${r.ds.id}`);
   }
 
   function updateSend(){
@@ -2056,7 +2389,7 @@
       <div class="ai-portrait"><img src="ai-scientist.png" alt="AI 助手形象"/><span class="ai-portrait-tag">AI 研究助手</span></div>
       <div class="ai-hello-text">
         <h3>你好，我是 AI 助手</h3>
-        <p>用一句话描述目标特性参数。我会匹配相似数据；未命中时用模型计算 RCS / SAR，结果在右侧展示。</p>
+        <p>用一句话描述目标特性参数。我会检索相似数据，相似度不足时改用模型计算 RCS / SAR，结果在右侧展示。</p>
         <div class="ai-examples">
           <button class="ai-example" data-ex="match">
             <svg class="ic"><use href="#i-search"/></svg>
@@ -2071,8 +2404,8 @@
     aiBody.appendChild(wrap);
     wrap.querySelectorAll("[data-ex]").forEach(btn => {
       btn.addEventListener("click", () => {
-        const text = btn.getAttribute("data-ex") === "match" ? CHAT_MATCH_EXAMPLE : CHAT_COMPUTE_EXAMPLE;
-        sendChat(text);
+        if (btn.getAttribute("data-ex") === "compute"){ beginComputeFlow(); return; }
+        sendChat(CHAT_MATCH_EXAMPLE);
       });
     });
   }
@@ -2285,7 +2618,7 @@
 二、数据匹配
 阈值：${CHAT_THRESHOLD * 100}%
 最高相似度：${pct(ranked[0].score)}%（${ranked[0].ds.id} ${ranked[0].ds.name}）
-结论：${report.matched ? "命中相似数据" : "未命中，已调用模型计算"}
+结论：${report.matched ? "命中相似数据" : "相似度低于阈值，已调用模型计算"}
 
 三、计算结果
 峰值 RCS：${r.peak} dBsm（入射余角 ${r.angle}°）
@@ -2300,7 +2633,7 @@ params.json / match-report.json / result.json / rcs.svg / sar.png / manifest.jso
     ];
 
     let sarUrl = null;
-    try { sarUrl = $("#sarAfter").toDataURL("image/png"); } catch (e) {}
+    try { sarUrl = $("#sarImage").toDataURL("image/png"); } catch (e) {}
     if (sarUrl) files.push({ name: "sar.png", data: dataUrlToBytes(sarUrl) });
 
     files.push({
@@ -2387,7 +2720,7 @@ params.json / match-report.json / result.json / rcs.svg / sar.png / manifest.jso
   window.addEventListener("resize", () => {
     clearTimeout(window.__rz);
     window.__rz = setTimeout(() => {
-      if (chat.last) { $("#sarEmpty").classList.add("hide"); renderResultCurves(chat.last.result); renderSAR(chat.last.result); }
+      if (chat.last) { renderResultCurves(chat.last.result); renderSAR(chat.last.result); }
     }, 120);
   });
 
